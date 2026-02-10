@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Valentine 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating GIF Background -->
+<div class="cartoon-bg">
+    <img src="one.gif" class="float slow left">
+    <img src="two.gif" class="float medium center">
+    <img src="three.gif" class="float slow right">
+    <img src="four.gif" class="float medium left2">
+    <img src="five.gif" class="float slow center2">
+    <img src="six.gif" class="float medium right2">
+</div>
+
+<div class="container">
+
+    <!-- STEP 1 -->
+    <div id="step1">
+        <h1>Tap the heart 💕</h1>
+        <p>Reach 5 taps to unlock the surprise</p>
+        <div class="heart" onclick="addLove()">❤️</div>
+        <p id="counter">Love taps: 0</p>
+    </div>
+
+    <!-- STEP 2 -->
+    <div id="step2" class="hidden">
+        <h1>You did it 💖</h1>
+        <p>Ready for what’s next?</p>
+        <button onclick="showMessage()">Open 💌</button>
+    </div>
+
+    <!-- STEP 3 -->
+    <div id="step3" class="hidden">
+        <h1>Will you be my Valentine? 💘</h1>
+        <button id="yesBtn">Yes 💕</button>
+        <button id="noBtn">No 🙈</button>
+        <p id="finalMessage" class="hidden">
+            I can’t wait to celebrate with you 🥰💐
+        </p>
+    </div>
+
+</div>
+
+<!-- Celebration Overlay -->
+<div id="celebration">
+    <img src="flower.gif" class="celebration-gif"> <!-- cute cartoon GIF on top -->
+    <h1>YAYYYY 💖🎉</h1>
+    <p>I can’t wait to celebrate with you 🥰💐</p>
+</div>
+
+<audio id="loveMusic" src="love.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
